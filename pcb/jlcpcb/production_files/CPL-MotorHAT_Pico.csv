@@ -1,0 +1,24 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+A1,RaspberryPi_Pico,RaspberryPi_Pico_Common_Unspecified,55.124264,-42.572359,-135.0,top
+C1,0.1uF,C_Disc_D4.7mm_W2.5mm_P5.00mm,10.0,-28.5,45.0,top
+C2,0.1uF,C_Disc_D4.7mm_W2.5mm_P5.00mm,27.5,-5.0,-45.0,top
+C3,0.1uF,C_Disc_D4.7mm_W2.5mm_P5.00mm,86.232233,-19.5,-135.0,top
+C4,0.1uF,C_Disc_D4.7mm_W2.5mm_P5.00mm,75.5,-43.0,135.0,top
+J1,Conn_01x03_Pin,PinHeader_1x03_P2.54mm_Vertical,27.323959,-51.676041,135.0,top
+J10,Conn_01x03_Pin,PinHeader_1x03_P2.54mm_Vertical,61.07999,-18.07001,-45.0,top
+J12,Conn_01x03_Pin,PinHeader_1x03_P2.54mm_Vertical,63.57999,-20.57001,-45.0,top
+J13,Conn_01x03_Pin,PinHeader_1x03_P2.54mm_Vertical,66.07999,-23.07001,-45.0,top
+J14,Conn_01x03_Pin,PinHeader_1x03_P2.54mm_Vertical,68.576041,-25.573959,-45.0,top
+J3,Conn_01x03_Pin,PinHeader_1x03_P2.54mm_Vertical,29.823959,-54.176041,135.0,top
+J4,Conn_01x03_Pin,PinHeader_1x03_P2.54mm_Vertical,32.323959,-56.676041,135.0,top
+J5,Conn_01x03_Pin,PinHeader_1x03_P2.54mm_Vertical,34.823959,-59.176041,135.0,top
+J6,Conn_01x05_Pin,PinHeader_1x05_P2.54mm_Vertical,10.583938,-9.416061,-45.0,top
+J7,Conn_01x05_Pin,PinHeader_1x05_P2.54mm_Vertical,11.823959,-42.323959,45.0,top
+J8,Conn_01x05_Pin,PinHeader_1x05_P2.54mm_Vertical,89.583938,-9.583938,-135.0,top
+J9,Conn_01x05_Pin,PinHeader_1x05_P2.54mm_Vertical,87.12001,-42.879989,135.0,top
+R1,5.1k,R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,48.5,-62.5,-45.0,top
+R2,5.1k,R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,45.5,-65.5,-45.0,top
+U1,ULN2003A,DIP-16_W7.62mm,18.613908,-37.111846,-135.0,top
+U2,ULN2003A,DIP-16_W7.62mm,19.111846,-13.613908,135.0,top
+U3,ULN2003A,DIP-16_W7.62mm,77.497937,-11.0,45.0,top
+U4,ULN2003A,DIP-16_W7.62mm,83.796051,-34.201886,-45.0,top
